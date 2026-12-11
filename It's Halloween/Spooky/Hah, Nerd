@@ -1,0 +1,96 @@
+<html> 
+
+
+<style>p.one {width: 300px; border: 15px solid rgb(39, 191, 215); padding: 10px; margin: 10px}
+
+p.two {width: 300px; border: 15px solid rgb(69, 116, 16); padding: 10px; margin: 10px;}
+
+p.three {width: 300px; border: 15px solid rgb(21, 16, 116); padding: 10px; margin: 10px}
+
+p.four {width: 300px; border: 15px solid rgb(255, 0, 208); padding: 10px; margin: 10px}
+
+body{background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRhDErz42D4JcqPYs7w2aARHwKFnXE2ZYMQQe6t6XRgQ&s=10"); background-repeat: no-repeat; background-position: right top; background-attachment: fixed;}</style>
+
+<body style="background-color:black;">
+
+<h1 style="color:aquamarine;">H<sub>2</sub>O Just add water</h1>
+
+<h2 style="color:blue;">4<sup>2</sup></h2>
+
+<h3 style="color:blueviolet;">Not quite pink</h3>
+
+<h3 class="delta" style="color:aqua; border: 2px solid aqua;">Patience; deltarune</h3>
+<h3 class="delta" style="color:red; border: 2px solid red;">Determination; deltarune</h3>
+<h3 class="delta" style="color:blue; border: 2px solid blue;">Integrity; deltarune</h3>
+<h3 class="delta" style="color:blueviolet; border: 2px solid blueviolet;">Perserverance; deltarune</h3>
+<h3 class="delta" style="color:chocolate; border: 2px solid chocolate">Bravery; deltarune</h3>
+<h3 class="delta" style="color:green; border: 2px solid green;">Kindness; deltarune</h3>
+<h3 class="delta" style="color:yellow; border: 2px solid yellow;">Justice; deltarune</h3>
+
+<a href="https://www.thebarbelleclub.co.uk/" target="_blank">The Barbelle Club</a><br>
+
+<a href="https://uk.webuy.com/" target="_blank">Visit CeX for realll</a><br>
+
+<a href="https://youtu.be/Dx5i1t0mN78?si=LIe2IfZtt7kGOb_2">My Linkie</a><br>
+
+<a href="https://youtu.be/13zMD2KtgCI?si=H2UcENxLNaYvEfRE">PIII</a>
+
+<p class="one" style="color:pink;">I made a box :3</p>
+
+<p class="two" style="color: purple;">I made a box :3</p.one>
+
+<p class="three" style="color:crimson;">I made a box :3</p>
+
+<p class="four" style="color:green;">I made a box :3</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXSBfngo9yK-z9HWBK884nIidmuivLy71be0C2yABPJw&s=10" alt="PIII" width="400"><br>
+
+<h2 style="color:darkorange">PIIIII</h2>
+
+<h3 style="color:White">Mainline Pokemon Games In Chronological Order</h3>
+<ol>
+    <li style="color:White">Pokémon Red</li>
+    <li style="color:White">Pokemon Green</li>
+    <li style="color:White">Pokémon Blue</li>
+    <li style="color:White">Pokémon Yellow: Special Pikachu Edition</li>
+    <li style="color:White">Pokémon Gold and Silver</li>
+    <li style="color:White">Pokémon Crystal</li>
+    <li style="color:White">Pokémon Ruby</li>
+    <li style="color:White">Pokemon Sapphire</li>
+    <li style="color:White">Pokemon Fire Red</li>
+    <li style="color:White">Pokemon Leaf Green</li>
+    <li style="color:White">Pokemon Emerald</li>
+    <li style="color:White">Pokémon Diamond</li>
+    <li style="color:White">Pokemon Pearl</li>
+    <li style="color:White">Pokémon Black</li>
+    <li style="color:White">Pokémon White</li>
+    <li style="color:White">Pokémon Black2</li>
+    <li style="color:White">Pokémon White2</li>
+    <li style="color:White">Pokémon X</li>
+    <li style="color:White">Pokémon Y</li>
+    <li style="color:White">Pokémon Sun</li>
+    <li style="color:White">Pokémon Moon</li>
+    <li style="color:White">Pokémon Ultra Sun</li>
+    <li style="color:White">Pokémon Ultra Moon</li>
+    <li style="color:White">Pokémon Let's Go, Pikachu!</li>
+    <li style="color:White">Pokémon Let's Go, Eevee!</li>
+    <li style="color:White">Pokémon Sword</li>
+    <li style="color:White">Pokémon Shield</li>
+    <li style="color:White">Pokémon Brilliant Diamond</li>
+    <li style="color:White">Pokémon Shining Pearl</li>
+    <li style="color:White">Pokémon Legends: Arceus</li>
+    <li style="color:White">Pokémon Scarlet</li>
+    <li style="color:White">Pokémon Violet</li>
+    <li style="color:White">Pokémon Legends: Z-A</li>
+</ol>
+
+<h4 style="color:aliceblue;">Very <span class="note">Important</span> Information</span><div>I promise</div></h4>
+
+<h1 style="color:aliceblue">Eeeyup</h1>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRAtd2Z9aAHZXlj0KE0JG_O8L8dD-m8_DjXJckCIRQr3V5LuvpAMIwL9vM6RYX2iGFErI1wS73W-35lsiDvqxbmxFFsrUaaYxQmN_qffu8&s=10"><div>
+
+<footer><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwPD2NS8n_slhDbU2Zhbwr36t-AXucsbo_6tk8eRDznA&s=10" width="50" height="30"></footer>
+
+</body>
+</html>
